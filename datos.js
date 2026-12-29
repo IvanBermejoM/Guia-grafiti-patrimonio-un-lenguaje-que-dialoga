@@ -56,8 +56,8 @@ window.GUIA = {
       categoria: "Memoria y homenaje (por confirmar)",   // ej.: Político, Educativo, Memoria
       modalidad: "Mural",
       estado: "Bueno (por confirmar)",
-      ubicacion: "",
-      autoria: "",
+      ubicacion: "Calle 26",
+      autoria: "Mal Crew",
       mapa: [0, 6],
       concepto: "Concepto de arte: retrato-monumento que humaniza la memoria",
 
