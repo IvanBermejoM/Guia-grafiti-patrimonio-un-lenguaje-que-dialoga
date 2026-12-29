@@ -22,7 +22,7 @@
     - No escribas comillas dobles dentro de un texto: lo cortan. Tampoco uses comillas angulares.
 */
 window.GUIA = {
-  enlace: "https://claude.ai/artifact/Vce1jDo1DNZDhzDM4MjMZZ",   // enlace de la guía (botón Compartir)
+  enlace: "#",   // enlace de la guía (botón Compartir)
 
   piezas: [
     {
