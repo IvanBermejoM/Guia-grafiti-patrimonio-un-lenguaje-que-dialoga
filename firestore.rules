@@ -1,0 +1,17 @@
+rules_version = '2';
+
+// Cada persona solo puede leer y cambiar su propia biblioteca.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /usuarios/{uid} {
+      function esSuya() { return request.auth != null && request.auth.uid == uid; }
+      function valida() {
+        return request.resource.data.keys().hasOnly(['nombre', 'datos', 'actualizado'])
+          && request.resource.data.nombre is string && request.resource.data.nombre.size() <= 30
+          && request.resource.data.datos is string && request.resource.data.datos.size() <= 200000;
+      }
+      allow read, delete: if esSuya();
+      allow create, update: if esSuya() && valida();
+    }
+  }
+}

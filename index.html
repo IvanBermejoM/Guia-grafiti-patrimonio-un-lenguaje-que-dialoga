@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Graffiti y patrimonio en el centro histórico de Bogotá</title>
+<meta name="claude:search" content="Guía visual interactiva en cuatro pasos para leer el grafiti del centro de Bogotá: mapa en 3D donde cada edificio crece y se pinta con su mural, lectura por capas con sonido, cortinilla de proceso, preguntas para interpretar cada grafiti y una tarjeta de recuerdo en imagen por cada uno. Prototipo académico de interfaz oscura con acento amarillo.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+
+</head>
+<body>
+<header class="barra">
+  <button class="marca-guia" data-ir="-1" aria-label="Graffiti y patrimonio, ir al inicio">
+    <span>Graffiti y patrimonio</span>
+  </button>
+  <nav class="progreso" id="progreso" aria-label="Pasos del recorrido"></nav>
+  <div id="sesion"></div>
+</header>
+<div class="cabeza" id="cabeza">
+  <h1 id="titulo" tabindex="-1"></h1>
+  <p id="guia"></p>
+  <p id="etiqueta"></p>
+</div>
+<main id="vista"><noscript>Activa JavaScript para usar la guía.</noscript></main>
+<footer>
+  <p id="pie"></p>
+  <p>Graffiti y patrimonio en el centro histórico de Bogotá: un lenguaje que dialoga. Trabajo de grado de Iván Andrés Bermejo Merchán, Diseño Gráfico, Fundación Universitaria Los Libertadores, 2026.</p>
+  <p id="privacidad"></p>
+</footer>
+
+<script src="datos.js"></script>
+<script src="js/config.js"></script>
+<script src="js/cuentas.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
